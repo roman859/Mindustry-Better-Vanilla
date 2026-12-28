@@ -10,7 +10,7 @@ Languages: English, Ukrainian (coming soon!)
 
 <br>
 
-[![Versions & Changelog](https://shields.io)](version.md)
+### [<kbd> 📦 Versions & Changelog </kbd>](version.md)
 
 </div>
 
